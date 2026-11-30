@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--e4850890-4ad4-5cb3-8d33-159cd04327bb",
+ "id": "bundle--5ff8d6ca-7f4d-586c-90ce-972f2d3eb2c1",
  "objects": [
   {
    "type": "identity",
@@ -3360,29 +3360,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--41fba851-3903-58b3-b795-f14007e024ce",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 5.226.140.115",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '5.226.140.115']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--d842ee80-bd74-5a6a-9be6-6029ed9d377e",
    "created": "2026-11-28T00:00:00.000Z",
    "modified": "2026-11-29T00:00:00.000Z",
@@ -5752,7 +5729,7 @@
    "spec_version": "2.1",
    "id": "indicator--2e22d7e9-d24d-5a5b-b3d2-ffe5a230ae4a",
    "created": "2026-11-28T00:00:00.000Z",
-   "modified": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
    "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
    "name": "Honeypot attacker 18.97.5.74",
    "indicator_types": [
@@ -5761,9 +5738,10 @@
    "pattern": "[ipv4-addr:value = '18.97.5.74']",
    "pattern_type": "stix",
    "valid_from": "2026-11-28T00:00:00.000Z",
-   "valid_until": "2026-12-06T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
-    "honeypot"
+    "honeypot",
+    "t-pot"
    ],
    "confidence": 70,
    "object_marking_refs": [
@@ -9145,6 +9123,29 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--2a0b361c-f303-5691-88e6-a5d070952a50",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 23.91.206.2",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '23.91.206.2']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "honeypot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--b43c3804-9e3f-50a0-8f72-3321cf153bb7",
    "created": "2026-11-26T00:00:00.000Z",
    "modified": "2026-11-29T00:00:00.000Z",
@@ -11547,29 +11548,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--e8c0f208-bdc8-57e9-81b8-fac9e292ad41",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 31.8.51.50",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '31.8.51.50']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--300b4369-d64c-5b76-bbe8-50db6f3755e7",
    "created": "2026-11-21T00:00:00.000Z",
    "modified": "2026-11-30T00:00:00.000Z",
@@ -12956,18 +12934,18 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--6cdc10bd-a175-5980-b27c-282a9dcedd00",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
+   "id": "indicator--f7a70b3b-3aa6-58de-903d-2610f8158a9c",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
    "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 31.129.241.151",
+   "name": "Honeypot attacker 31.129.240.132",
    "indicator_types": [
     "malicious-activity"
    ],
-   "pattern": "[ipv4-addr:value = '31.129.241.151']",
+   "pattern": "[ipv4-addr:value = '31.129.240.132']",
    "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -13201,6 +13179,29 @@
    "valid_until": "2026-12-06T00:00:00.000Z",
    "labels": [
     "key-thief"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--75c05eb5-ede6-573c-9a02-4881c02a0aae",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 31.202.16.170",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '31.202.16.170']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "honeypot"
    ],
    "confidence": 70,
    "object_marking_refs": [
@@ -21818,7 +21819,7 @@
    "spec_version": "2.1",
    "id": "indicator--ed41488c-8aca-5965-a2b6-22530e9c56c4",
    "created": "2026-11-23T00:00:00.000Z",
-   "modified": "2026-11-26T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
    "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
    "name": "Honeypot attacker 36.255.97.154",
    "indicator_types": [
@@ -21827,7 +21828,7 @@
    "pattern": "[ipv4-addr:value = '36.255.97.154']",
    "pattern_type": "stix",
    "valid_from": "2026-11-23T00:00:00.000Z",
-   "valid_until": "2026-12-03T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -22032,6 +22033,29 @@
     "malicious-activity"
    ],
    "pattern": "[ipv4-addr:value = '37.44.219.169']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "key-thief"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--11037d59-ce59-5ae0-8596-906697d507cc",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 37.44.219.229",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '37.44.219.229']",
    "pattern_type": "stix",
    "valid_from": "2026-11-29T00:00:00.000Z",
    "valid_until": "2026-12-07T00:00:00.000Z",
@@ -23004,6 +23028,29 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-25T00:00:00.000Z",
    "valid_until": "2026-12-03T00:00:00.000Z",
+   "labels": [
+    "key-thief"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--068d90fa-3011-53fe-a89e-a3543d0c2d5c",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 38.6.211.43",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '38.6.211.43']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "key-thief"
    ],
@@ -24836,7 +24883,7 @@
    "spec_version": "2.1",
    "id": "indicator--d442e885-b579-590b-a7cb-31b380f94fa6",
    "created": "2026-11-26T00:00:00.000Z",
-   "modified": "2026-11-27T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
    "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
    "name": "Honeypot attacker 40.124.123.6",
    "indicator_types": [
@@ -24845,7 +24892,7 @@
    "pattern": "[ipv4-addr:value = '40.124.123.6']",
    "pattern_type": "stix",
    "valid_from": "2026-11-26T00:00:00.000Z",
-   "valid_until": "2026-12-04T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -25552,6 +25599,29 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--8a2269dd-4fc7-567b-a962-a86157409732",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 41.248.225.146",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '41.248.225.146']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "honeypot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--1ae4d752-0a7d-570e-b8c2-45cc88ff63aa",
    "created": "2026-11-26T00:00:00.000Z",
    "modified": "2026-11-27T00:00:00.000Z",
@@ -25865,29 +25935,6 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-26T00:00:00.000Z",
    "valid_until": "2026-12-04T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--56e99b0c-4c14-54c9-b8a4-31486e9dfe3a",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 42.224.75.197",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '42.224.75.197']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -27380,29 +27427,6 @@
    "valid_until": "2026-12-03T00:00:00.000Z",
    "labels": [
     "key-thief"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--952d69d1-33d2-50f8-b702-3a1f64c975fb",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 43.246.202.95",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '43.246.202.95']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
    ],
    "confidence": 70,
    "object_marking_refs": [
@@ -31551,29 +31575,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--be4f507a-0d1c-5282-a4e9-c881e1d9817c",
-   "created": "2026-11-21T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 45.79.145.93",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '45.79.145.93']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-21T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--fefa996f-8dde-5636-81e4-2af2866f5bd2",
    "created": "2026-11-23T00:00:00.000Z",
    "modified": "2026-11-24T00:00:00.000Z",
@@ -34846,6 +34847,30 @@
    "pattern": "[ipv4-addr:value = '45.138.12.42']",
    "pattern_type": "stix",
    "valid_from": "2026-11-22T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "honeypot",
+    "t-pot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--60f87f0a-f18c-5cf5-81d4-b53f0a925747",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 45.138.12.168",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '45.138.12.168']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
    "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "honeypot",
@@ -38475,29 +38500,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--8486a542-c907-5b0a-90f7-0b72baead25e",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 46.20.139.18",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '46.20.139.18']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--f937f2df-5843-5d1f-9620-78fcfec932d0",
    "created": "2026-11-27T00:00:00.000Z",
    "modified": "2026-11-28T00:00:00.000Z",
@@ -41777,6 +41779,29 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--a60e45a7-4e8f-53c7-8377-02f4ae83203e",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 49.142.208.11",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '49.142.208.11']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "honeypot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--574acca5-887e-5890-ab61-ed45914858c4",
    "created": "2026-11-26T00:00:00.000Z",
    "modified": "2026-11-27T00:00:00.000Z",
@@ -42003,6 +42028,29 @@
    "pattern": "[ipv4-addr:value = '50.6.195.65']",
    "pattern_type": "stix",
    "valid_from": "2026-11-28T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "honeypot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1f43212a-307c-539f-b34c-53e612542073",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 50.6.197.187",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '50.6.197.187']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
    "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "honeypot"
@@ -42584,29 +42632,6 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-25T00:00:00.000Z",
    "valid_until": "2026-12-03T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--e42671c1-59e4-51d3-98a0-8025140f485d",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 50.116.55.134",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '50.116.55.134']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -45965,6 +45990,29 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-23T00:00:00.000Z",
    "valid_until": "2026-12-01T00:00:00.000Z",
+   "labels": [
+    "honeypot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--6abe4c7a-b2f6-564d-88df-57af88460f82",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 61.72.55.130",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '61.72.55.130']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -51998,29 +52046,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--2663fb4f-0773-5eda-bd17-72b307c394ee",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 66.132.159.141",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '66.132.159.141']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--3d2496ea-4ce2-509e-a916-f950aaf3786d",
    "created": "2026-11-28T00:00:00.000Z",
    "modified": "2026-11-30T00:00:00.000Z",
@@ -53093,7 +53118,7 @@
    "spec_version": "2.1",
    "id": "indicator--5e5f8081-f4fc-5bd0-852c-54facb4898db",
    "created": "2026-11-21T00:00:00.000Z",
-   "modified": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
    "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
    "name": "Honeypot attacker 66.132.186.195",
    "indicator_types": [
@@ -53102,7 +53127,7 @@
    "pattern": "[ipv4-addr:value = '66.132.186.195']",
    "pattern_type": "stix",
    "valid_from": "2026-11-21T00:00:00.000Z",
-   "valid_until": "2026-12-06T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "honeypot",
     "t-pot"
@@ -53779,29 +53804,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--e508f73b-c9cc-5598-9694-de1940d9bc7d",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 66.132.195.95",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '66.132.195.95']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--b65c9f36-118a-500a-a510-f8441b77af23",
    "created": "2026-11-26T00:00:00.000Z",
    "modified": "2026-11-29T00:00:00.000Z",
@@ -54137,7 +54139,7 @@
    "spec_version": "2.1",
    "id": "indicator--65a58c26-ad97-5d03-a1dc-bdb3557307ca",
    "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-28T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
    "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
    "name": "Honeypot attacker 66.132.195.122",
    "indicator_types": [
@@ -54146,7 +54148,7 @@
    "pattern": "[ipv4-addr:value = '66.132.195.122']",
    "pattern_type": "stix",
    "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-12-05T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "honeypot",
     "t-pot"
@@ -54505,6 +54507,29 @@
    "labels": [
     "honeypot",
     "t-pot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--21508a65-8b81-5a23-be5e-b248a161052a",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 66.132.195.242",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '66.132.195.242']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "honeypot"
    ],
    "confidence": 70,
    "object_marking_refs": [
@@ -56960,6 +56985,29 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--c4e0bfb0-67f2-5467-a07e-05a5c2e17cc4",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 70.81.127.119",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '70.81.127.119']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "honeypot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--b567a647-3a1c-5f09-bdaa-41f81c09dd2c",
    "created": "2026-11-25T00:00:00.000Z",
    "modified": "2026-11-26T00:00:00.000Z",
@@ -57817,6 +57865,29 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--64c76bba-dde1-5f2b-89be-a09f745538f3",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 72.195.192.147",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '72.195.192.147']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "honeypot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--debaa087-1ed5-585e-9f8e-38a1eb7e788d",
    "created": "2026-11-26T00:00:00.000Z",
    "modified": "2026-11-27T00:00:00.000Z",
@@ -57829,6 +57900,29 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-26T00:00:00.000Z",
    "valid_until": "2026-12-04T00:00:00.000Z",
+   "labels": [
+    "honeypot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0a6e4b41-be9b-55ad-a8d7-5236be6c95de",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 72.224.198.61",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '72.224.198.61']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -58200,6 +58294,29 @@
    "valid_until": "2026-12-01T00:00:00.000Z",
    "labels": [
     "key-thief"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--949cdde8-7f03-54ce-9694-902f68185387",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 72.255.52.11",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '72.255.52.11']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "honeypot"
    ],
    "confidence": 70,
    "object_marking_refs": [
@@ -58743,29 +58860,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--f0226ba8-d0a7-5534-a544-564233942deb",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 75.75.95.150",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '75.75.95.150']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--de161e5b-813f-5f8f-8acb-536366203084",
    "created": "2026-11-28T00:00:00.000Z",
    "modified": "2026-11-29T00:00:00.000Z",
@@ -58870,29 +58964,6 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-28T00:00:00.000Z",
    "valid_until": "2026-12-06T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--d71935ae-4acb-598b-b924-bdadec3a2ed1",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 76.35.113.199",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '76.35.113.199']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -61392,29 +61463,6 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-27T00:00:00.000Z",
    "valid_until": "2026-12-05T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--8aaf9b5a-35f7-5751-8100-64f78eebb9e6",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 78.179.148.107",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '78.179.148.107']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -67081,6 +67129,29 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--2468ce92-b2a9-58af-892a-5e60c6254073",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 82.40.107.160",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '82.40.107.160']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "key-thief"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--fdfd0378-4e69-5078-b597-25cbe88a41fa",
    "created": "2026-11-27T00:00:00.000Z",
    "modified": "2026-11-28T00:00:00.000Z",
@@ -68294,29 +68365,6 @@
    "valid_until": "2026-12-03T00:00:00.000Z",
    "labels": [
     "key-thief"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--130ea0e5-c64c-566c-a7ff-03faab0f6f4e",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 83.142.11.200",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '83.142.11.200']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
    ],
    "confidence": 70,
    "object_marking_refs": [
@@ -69843,6 +69891,29 @@
    "labels": [
     "honeypot",
     "t-pot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f37981ad-7fcc-572f-bfe6-9fbef502efbe",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 85.155.15.188",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '85.155.15.188']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "honeypot"
    ],
    "confidence": 70,
    "object_marking_refs": [
@@ -72371,29 +72442,6 @@
    "valid_until": "2026-12-03T00:00:00.000Z",
    "labels": [
     "key-thief"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--ea58591f-1fff-5753-92ae-42aaff08a572",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 88.135.219.235",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '88.135.219.235']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
    ],
    "confidence": 70,
    "object_marking_refs": [
@@ -75691,6 +75739,29 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-28T00:00:00.000Z",
    "valid_until": "2026-12-06T00:00:00.000Z",
+   "labels": [
+    "honeypot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e423d442-6f08-50ad-876a-16faf834ac1b",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 91.228.123.64",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '91.228.123.64']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -79124,6 +79195,29 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-24T00:00:00.000Z",
    "valid_until": "2026-12-02T00:00:00.000Z",
+   "labels": [
+    "honeypot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--aac84663-d588-5a26-939c-adabe59f8bb2",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 95.58.255.251",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '95.58.255.251']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -83193,7 +83287,7 @@
    "spec_version": "2.1",
    "id": "indicator--ef472218-49c3-58cb-bcef-4aea2a61bc44",
    "created": "2026-11-28T00:00:00.000Z",
-   "modified": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
    "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
    "name": "Honeypot attacker 103.84.236.242",
    "indicator_types": [
@@ -83202,7 +83296,7 @@
    "pattern": "[ipv4-addr:value = '103.84.236.242']",
    "pattern_type": "stix",
    "valid_from": "2026-11-28T00:00:00.000Z",
-   "valid_until": "2026-12-06T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -83804,6 +83898,29 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-26T00:00:00.000Z",
    "valid_until": "2026-12-04T00:00:00.000Z",
+   "labels": [
+    "honeypot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--86a8e289-3539-5756-ab05-20372c838699",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 103.139.11.231",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '103.139.11.231']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -86268,7 +86385,8 @@
    "valid_from": "2026-11-26T00:00:00.000Z",
    "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
-    "honeypot"
+    "honeypot",
+    "t-pot"
    ],
    "confidence": 70,
    "object_marking_refs": [
@@ -88371,29 +88489,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--b9e860a0-01be-57d1-9c0c-c9fb3b4933ca",
-   "created": "2026-11-21T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 104.155.104.139",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '104.155.104.139']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-21T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--de8200ad-d078-5af1-8617-f82ca1bbb19e",
    "created": "2026-11-26T00:00:00.000Z",
    "modified": "2026-11-27T00:00:00.000Z",
@@ -89285,6 +89380,29 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-25T00:00:00.000Z",
    "valid_until": "2026-12-03T00:00:00.000Z",
+   "labels": [
+    "key-thief"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0602c1ad-717e-5f63-9502-d1bc80e67422",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 104.222.187.79",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '104.222.187.79']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "key-thief"
    ],
@@ -90406,6 +90524,29 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--12772f83-086e-5525-8e1f-2f0c68cb78be",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 104.238.10.98",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '104.238.10.98']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "key-thief"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--765e42b0-aa47-5371-8d0f-3613be642e02",
    "created": "2026-11-27T00:00:00.000Z",
    "modified": "2026-11-28T00:00:00.000Z",
@@ -91407,6 +91548,29 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-28T00:00:00.000Z",
    "valid_until": "2026-12-06T00:00:00.000Z",
+   "labels": [
+    "key-thief"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--dca3a565-e599-5484-8db6-952d0ebecfc9",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 104.239.86.226",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '104.239.86.226']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "key-thief"
    ],
@@ -93034,29 +93198,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--ced999ed-3db1-5aee-823c-33722c825cbc",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 106.12.148.154",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '106.12.148.154']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--eae2a823-042f-5023-bc20-b46ac6fe3a98",
    "created": "2026-11-26T00:00:00.000Z",
    "modified": "2026-11-27T00:00:00.000Z",
@@ -93195,29 +93336,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--ab1de02f-683b-50aa-ac9d-3c5f7d16ac67",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 106.36.197.238",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '106.36.197.238']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--60db94a9-753f-5fa2-ab49-ad1f7800abe6",
    "created": "2026-11-26T00:00:00.000Z",
    "modified": "2026-11-27T00:00:00.000Z",
@@ -93277,29 +93395,6 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-23T00:00:00.000Z",
    "valid_until": "2026-12-01T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--dff29cc8-2cd3-5284-88dc-ee530045b2eb",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 106.70.11.100",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '106.70.11.100']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -94234,6 +94329,29 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--3a5ecdd1-1ada-5870-8bdd-3dc63d1e4d2e",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 107.127.0.136",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '107.127.0.136']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "key-thief"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--b27bd16c-d485-5866-8e6e-eb6e01e510a9",
    "created": "2026-11-28T00:00:00.000Z",
    "modified": "2026-11-28T00:00:00.000Z",
@@ -94672,6 +94790,29 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--c406170f-13af-594e-9e20-c4297751caf4",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 107.174.25.239",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '107.174.25.239']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "key-thief"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--bf6ff301-9478-52bc-8ad5-919ca6087beb",
    "created": "2026-11-28T00:00:00.000Z",
    "modified": "2026-11-29T00:00:00.000Z",
@@ -94870,6 +95011,29 @@
    "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "honeypot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b0bf2fe7-f5cf-5040-a386-ffd4d483d071",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 107.174.194.110",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '107.174.194.110']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "key-thief"
    ],
    "confidence": 70,
    "object_marking_refs": [
@@ -95962,6 +96126,29 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--4450ec77-ff38-54fb-868d-52690be86719",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 109.104.168.159",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '109.104.168.159']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "honeypot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--55a4e3aa-427a-51b8-8057-6390885f06df",
    "created": "2026-11-26T00:00:00.000Z",
    "modified": "2026-11-27T00:00:00.000Z",
@@ -96719,7 +96906,7 @@
    "spec_version": "2.1",
    "id": "indicator--536945cb-aca3-5e28-b82e-80163a0617a2",
    "created": "2026-11-27T00:00:00.000Z",
-   "modified": "2026-11-28T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
    "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
    "name": "Honeypot attacker 109.160.32.44",
    "indicator_types": [
@@ -96728,7 +96915,7 @@
    "pattern": "[ipv4-addr:value = '109.160.32.44']",
    "pattern_type": "stix",
    "valid_from": "2026-11-27T00:00:00.000Z",
-   "valid_until": "2026-12-05T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "honeypot",
     "t-pot"
@@ -96910,7 +97097,7 @@
    "spec_version": "2.1",
    "id": "indicator--0e21829d-aee6-5086-bb16-485b31b3d6a9",
    "created": "2026-11-25T00:00:00.000Z",
-   "modified": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
    "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
    "name": "Honeypot attacker 109.160.32.105",
    "indicator_types": [
@@ -96919,7 +97106,7 @@
    "pattern": "[ipv4-addr:value = '109.160.32.105']",
    "pattern_type": "stix",
    "valid_from": "2026-11-25T00:00:00.000Z",
-   "valid_until": "2026-12-06T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "honeypot",
     "t-pot"
@@ -98653,29 +98840,6 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-28T00:00:00.000Z",
    "valid_until": "2026-12-06T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--af40e78b-7fe1-5b12-afb1-a2f5d3d1f2e1",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 111.22.5.101",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '111.22.5.101']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -102064,29 +102228,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--57f3057e-fd11-5d66-af10-6d571abfd9bf",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 117.212.45.85",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '117.212.45.85']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--80845d84-c004-5ad6-ae36-4db855cd3b22",
    "created": "2026-11-24T00:00:00.000Z",
    "modified": "2026-11-25T00:00:00.000Z",
@@ -104034,6 +104175,29 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--bd74477c-9118-595b-9763-f6c001645300",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 120.27.216.159",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '120.27.216.159']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "honeypot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--6a1bace3-9268-525c-b9cf-94bb0bb38c9d",
    "created": "2026-11-26T00:00:00.000Z",
    "modified": "2026-11-27T00:00:00.000Z",
@@ -104230,6 +104394,29 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-25T00:00:00.000Z",
    "valid_until": "2026-12-03T00:00:00.000Z",
+   "labels": [
+    "honeypot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d36eb4f8-ebde-58c0-8fda-d7abe9d76236",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 120.48.179.46",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '120.48.179.46']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -106597,6 +106784,29 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--835f7a39-0e6f-5ed4-a826-ef1978c94e2b",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 124.223.101.223",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '124.223.101.223']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "honeypot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--5da75783-3e4a-5122-871d-3b8670420c15",
    "created": "2026-11-24T00:00:00.000Z",
    "modified": "2026-11-26T00:00:00.000Z",
@@ -106609,29 +106819,6 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-24T00:00:00.000Z",
    "valid_until": "2026-12-03T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--e6354b0c-c353-5f0d-b484-b37ec1acc99c",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 124.234.240.16",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '124.234.240.16']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -108059,7 +108246,7 @@
    "spec_version": "2.1",
    "id": "indicator--2698d4e7-950c-52b4-838c-0c8664971f1a",
    "created": "2026-11-24T00:00:00.000Z",
-   "modified": "2026-11-27T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
    "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
    "name": "Honeypot attacker 134.122.89.174",
    "indicator_types": [
@@ -108068,7 +108255,7 @@
    "pattern": "[ipv4-addr:value = '134.122.89.174']",
    "pattern_type": "stix",
    "valid_from": "2026-11-24T00:00:00.000Z",
-   "valid_until": "2026-12-04T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "honeypot",
     "t-pot"
@@ -110792,29 +110979,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--47363098-eb44-5559-b256-9965fb64e700",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 140.213.200.156",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '140.213.200.156']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--b3017bca-1fb2-5fcd-920e-3390e3a93cca",
    "created": "2026-11-23T00:00:00.000Z",
    "modified": "2026-11-24T00:00:00.000Z",
@@ -111761,6 +111925,29 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--93b4e955-193d-5386-971e-0d37c2b6a2e4",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 142.111.150.152",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '142.111.150.152']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "key-thief"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--52f7bf1b-107d-5e11-8880-1896c7a6f1ad",
    "created": "2026-11-25T00:00:00.000Z",
    "modified": "2026-11-26T00:00:00.000Z",
@@ -112003,6 +112190,29 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-27T00:00:00.000Z",
    "valid_until": "2026-12-05T00:00:00.000Z",
+   "labels": [
+    "key-thief"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ef284de3-75de-531d-bed9-6da818ae862d",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 142.147.131.131",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '142.147.131.131']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "key-thief"
    ],
@@ -113404,6 +113614,52 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--c2f9051f-3011-5b16-8462-c47422bbae0b",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 145.223.54.108",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '145.223.54.108']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "key-thief"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--098ca9a1-71e3-5d84-b4d5-cd6a4596212e",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 145.223.54.194",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '145.223.54.194']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "key-thief"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--1ee73493-0c27-583d-b719-b8d9bbaa6661",
    "created": "2026-11-26T00:00:00.000Z",
    "modified": "2026-11-27T00:00:00.000Z",
@@ -113600,6 +113856,29 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-25T00:00:00.000Z",
    "valid_until": "2026-12-03T00:00:00.000Z",
+   "labels": [
+    "key-thief"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--656e2892-2120-56de-946e-5af26043255f",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 145.241.167.136",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '145.241.167.136']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "key-thief"
    ],
@@ -114086,6 +114365,29 @@
    "valid_until": "2026-12-03T00:00:00.000Z",
    "labels": [
     "key-thief"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2821688f-5799-5b77-ba11-bd6336464bb0",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 146.120.225.191",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '146.120.225.191']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "honeypot"
    ],
    "confidence": 70,
    "object_marking_refs": [
@@ -114804,6 +115106,29 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-25T00:00:00.000Z",
    "valid_until": "2026-12-03T00:00:00.000Z",
+   "labels": [
+    "honeypot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--6b574ee2-2a8b-527b-ac37-d1b615be36e3",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 147.185.132.28",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '147.185.132.28']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -117682,6 +118007,29 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-25T00:00:00.000Z",
    "valid_until": "2026-12-03T00:00:00.000Z",
+   "labels": [
+    "key-thief"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--72d014d8-afda-5d14-a12b-649ab2fe9fdf",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 149.57.250.202",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '149.57.250.202']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "key-thief"
    ],
@@ -122003,6 +122351,29 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--abbb3139-de51-5f8e-ae71-d5fb927a4780",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 154.6.50.139",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '154.6.50.139']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "key-thief"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--f1c3164f-14cb-5917-991b-1118368a7f46",
    "created": "2026-11-26T00:00:00.000Z",
    "modified": "2026-11-27T00:00:00.000Z",
@@ -122999,6 +123370,29 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--fbf4f380-9895-5e83-bc66-aa02ac7aa805",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 154.29.235.199",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '154.29.235.199']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "key-thief"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--331af2d9-37d4-59f0-8a2f-cfafa909d7f2",
    "created": "2026-11-29T00:00:00.000Z",
    "modified": "2026-11-29T00:00:00.000Z",
@@ -123594,6 +123988,29 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-26T00:00:00.000Z",
    "valid_until": "2026-12-03T00:00:00.000Z",
+   "labels": [
+    "key-thief"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1e1dba4e-1bea-59f7-84ec-6d098acc7e18",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 154.221.60.253",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '154.221.60.253']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "key-thief"
    ],
@@ -125879,29 +126296,6 @@
     "malicious-activity"
    ],
    "pattern": "[ipv4-addr:value = '157.156.74.190']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--88d20457-ee59-5cab-b992-cc5a38e7bbdd",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 157.156.220.7",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '157.156.220.7']",
    "pattern_type": "stix",
    "valid_from": "2026-11-22T00:00:00.000Z",
    "valid_until": "2026-11-30T00:00:00.000Z",
@@ -133476,29 +133870,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--db745712-c20a-5369-b1f9-78412cf46e17",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 170.83.55.158",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '170.83.55.158']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--be2f6fa5-01cd-5f7d-86c9-6275ada6c8d7",
    "created": "2026-11-25T00:00:00.000Z",
    "modified": "2026-11-26T00:00:00.000Z",
@@ -133824,29 +134195,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--ce8f4ecb-9074-5358-b4c3-5160793c8df7",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 170.238.49.146",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '170.238.49.146']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--a65cac24-369b-5aed-a353-7b46ddaefd67",
    "created": "2026-11-28T00:00:00.000Z",
    "modified": "2026-11-29T00:00:00.000Z",
@@ -133859,6 +134207,29 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-28T00:00:00.000Z",
    "valid_until": "2026-12-06T00:00:00.000Z",
+   "labels": [
+    "honeypot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--133c7fb3-03ca-5006-8b9f-439f18402e81",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 170.247.41.178",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '170.247.41.178']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -134384,7 +134755,7 @@
    "spec_version": "2.1",
    "id": "indicator--d2557eac-e214-519f-90c4-67e7c245d82e",
    "created": "2026-11-28T00:00:00.000Z",
-   "modified": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
    "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
    "name": "Honeypot attacker 172.96.182.111",
    "indicator_types": [
@@ -134393,7 +134764,7 @@
    "pattern": "[ipv4-addr:value = '172.96.182.111']",
    "pattern_type": "stix",
    "valid_from": "2026-11-28T00:00:00.000Z",
-   "valid_until": "2026-12-06T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -137277,6 +137648,29 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--da7323a0-02cc-5f4b-bb56-df2609fc7564",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 173.211.69.92",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '173.211.69.92']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "key-thief"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--e903f3d3-eb31-5d7f-9943-3c883c6a2750",
    "created": "2026-11-26T00:00:00.000Z",
    "modified": "2026-11-27T00:00:00.000Z",
@@ -139456,7 +139850,7 @@
    "spec_version": "2.1",
    "id": "indicator--d46270d7-0b45-53f4-8511-034442c26749",
    "created": "2026-11-26T00:00:00.000Z",
-   "modified": "2026-11-28T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
    "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
    "name": "Honeypot attacker 175.123.253.77",
    "indicator_types": [
@@ -139465,7 +139859,7 @@
    "pattern": "[ipv4-addr:value = '175.123.253.77']",
    "pattern_type": "stix",
    "valid_from": "2026-11-26T00:00:00.000Z",
-   "valid_until": "2026-12-05T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "honeypot",
     "t-pot"
@@ -139998,29 +140392,6 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-28T00:00:00.000Z",
    "valid_until": "2026-12-06T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--2e11aa4d-b10f-565a-82a2-05677be20234",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 176.37.139.148",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '176.37.139.148']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -144463,6 +144834,30 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--d25484a0-13b0-5e20-b494-779030deaf14",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 180.243.34.9",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '180.243.34.9']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "honeypot",
+    "t-pot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--d6fbef93-7449-546f-8115-b36c54355a2d",
    "created": "2026-11-29T00:00:00.000Z",
    "modified": "2026-11-30T00:00:00.000Z",
@@ -147768,6 +148163,29 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--88254817-cf62-55c8-8dbd-4ae4c71fbe0f",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 185.98.170.65",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '185.98.170.65']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "key-thief"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--fbf8a564-a091-5eb3-8b1c-51d67cfbf30b",
    "created": "2026-11-27T00:00:00.000Z",
    "modified": "2026-11-28T00:00:00.000Z",
@@ -147922,29 +148340,6 @@
    "labels": [
     "honeypot",
     "t-pot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--52a7df6d-6943-5fd6-a978-1378a78398f7",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 185.111.117.95",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '185.111.117.95']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
    ],
    "confidence": 70,
    "object_marking_refs": [
@@ -148643,29 +149038,6 @@
    "labels": [
     "honeypot",
     "t-pot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--f1392c14-a341-521c-b7e9-9b615a0e403e",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 185.186.131.110",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '185.186.131.110']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
    ],
    "confidence": 70,
    "object_marking_refs": [
@@ -152374,6 +152746,29 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--75e22c52-8ae6-5aa9-a9cb-1e405df6f594",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 187.236.107.197",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '187.236.107.197']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "honeypot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--138943c4-f3ca-55ca-8bd6-8514402b9fc3",
    "created": "2026-11-26T00:00:00.000Z",
    "modified": "2026-11-27T00:00:00.000Z",
@@ -152896,6 +153291,29 @@
    "valid_until": "2026-12-03T00:00:00.000Z",
    "labels": [
     "key-thief"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e450f0af-59b6-57ab-9456-c918081725be",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 188.187.5.61",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '188.187.5.61']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "honeypot"
    ],
    "confidence": 70,
    "object_marking_refs": [
@@ -153783,29 +154201,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--768ff0f8-f8d3-559b-a1c3-2f6391da5826",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 190.17.122.79",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '190.17.122.79']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--d325db55-732a-5793-812c-4a6e0fdd399a",
    "created": "2026-11-23T00:00:00.000Z",
    "modified": "2026-11-24T00:00:00.000Z",
@@ -154418,6 +154813,29 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-27T00:00:00.000Z",
    "valid_until": "2026-12-05T00:00:00.000Z",
+   "labels": [
+    "honeypot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8f6d4ba5-c30d-5fbd-bc9f-a326a5d22255",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 190.131.214.243",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '190.131.214.243']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -155352,6 +155770,29 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--056e0284-c1e8-51ab-b8ef-5d99ea729e39",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 191.101.181.153",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '191.101.181.153']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "key-thief"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--b5bd1a1d-a96f-57e8-a5a8-c696b8895aa3",
    "created": "2026-11-28T00:00:00.000Z",
    "modified": "2026-11-29T00:00:00.000Z",
@@ -155712,6 +156153,29 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-25T00:00:00.000Z",
    "valid_until": "2026-12-03T00:00:00.000Z",
+   "labels": [
+    "honeypot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--9eb97d61-037b-5c88-ba09-58c58616e140",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 192.42.116.100",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '192.42.116.100']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -156753,6 +157217,29 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-29T00:00:00.000Z",
    "valid_until": "2026-12-06T00:00:00.000Z",
+   "labels": [
+    "key-thief"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--65bba521-4121-5dbd-9b04-e1299babe1a4",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 192.241.104.142",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '192.241.104.142']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "key-thief"
    ],
@@ -158922,6 +159409,29 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--2a66bd4d-5c23-500e-952c-dbe3e4408128",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 194.180.48.149",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '194.180.48.149']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "honeypot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--06496cd8-131a-5402-8dd4-e6469b7efa63",
    "created": "2026-11-29T00:00:00.000Z",
    "modified": "2026-11-30T00:00:00.000Z",
@@ -158994,75 +159504,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--0fb00bdd-a90b-5d78-a0aa-ba095ff99c4e",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 194.187.176.13",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '194.187.176.13']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--31354ed5-27ea-53e7-831c-93503ac2de42",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 194.187.176.21",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '194.187.176.21']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--b3c8cd9f-a529-50ca-9230-b6b027eb8586",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 194.187.176.28",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '194.187.176.28']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--4ee3016c-a0d6-547f-9872-e3b294c84340",
    "created": "2026-11-25T00:00:00.000Z",
    "modified": "2026-11-26T00:00:00.000Z",
@@ -159075,75 +159516,6 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-25T00:00:00.000Z",
    "valid_until": "2026-12-03T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--6d2208cf-9d4e-5002-8dfe-ba2dc7ea23ae",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 194.187.176.39",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '194.187.176.39']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--d84be547-cd15-5823-9710-5ffd1c4270a2",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 194.187.176.43",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '194.187.176.43']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--0aa5ad8c-dc36-5cb1-b67b-b650ca9d23fc",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 194.187.176.57",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '194.187.176.57']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -159178,29 +159550,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--207868c8-7dea-5fd6-bd0c-8ce702b4de8f",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 194.187.176.74",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '194.187.176.74']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--06a0b42f-6f60-54d1-b19a-c32e49afb34b",
    "created": "2026-11-25T00:00:00.000Z",
    "modified": "2026-11-26T00:00:00.000Z",
@@ -159213,52 +159562,6 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-25T00:00:00.000Z",
    "valid_until": "2026-12-03T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--100991c7-83f0-58a6-90d5-6669d8610bd5",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 194.187.176.92",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '194.187.176.92']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--e3c01ebd-44c3-5dfc-91c8-03596b7bb13e",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 194.187.176.104",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '194.187.176.104']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -159339,52 +159642,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--7833112a-7845-5e25-9bdc-d114aa837fa2",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 194.187.176.129",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '194.187.176.129']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--f14597c1-730f-5fa6-a6fa-a2292b95c731",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 194.187.176.133",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '194.187.176.133']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--877904d3-9db4-5a81-b3ce-ed6da76ef232",
    "created": "2026-11-22T00:00:00.000Z",
    "modified": "2026-11-30T00:00:00.000Z",
@@ -159397,29 +159654,6 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-22T00:00:00.000Z",
    "valid_until": "2026-12-07T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--ca715cc9-36bc-5da3-b8ea-cd8c0ad0b986",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 194.187.176.167",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '194.187.176.167']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -159500,29 +159734,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--1ab86138-28c5-5fe4-ad95-11a05a98325b",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 194.187.176.200",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '194.187.176.200']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--1f894804-ee55-57f1-aaac-1552cc34bb4b",
    "created": "2026-11-22T00:00:00.000Z",
    "modified": "2026-11-23T00:00:00.000Z",
@@ -159532,98 +159743,6 @@
     "malicious-activity"
    ],
    "pattern": "[ipv4-addr:value = '194.187.176.212']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--52f778c3-01df-5608-a595-0fd6967de1bb",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 194.187.176.213",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '194.187.176.213']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--2b8072ec-252e-52f9-a718-10bdc78c8530",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 194.187.176.218",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '194.187.176.218']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--41ede0de-db51-5e1e-a36a-7bf2c6f68299",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 194.187.176.219",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '194.187.176.219']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--1879a88c-fb94-571b-8d7c-faf4c790ffba",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 194.187.176.222",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '194.187.176.222']",
    "pattern_type": "stix",
    "valid_from": "2026-11-22T00:00:00.000Z",
    "valid_until": "2026-11-30T00:00:00.000Z",
@@ -159650,75 +159769,6 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-25T00:00:00.000Z",
    "valid_until": "2026-12-03T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--9bf5b704-edd1-503f-b790-327323defb3d",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 194.187.176.240",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '194.187.176.240']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--129776b8-6231-584c-8c15-8d22cf560390",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 194.187.176.241",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '194.187.176.241']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--a4514324-7126-5375-b18f-e78ca64ec2c9",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 194.187.176.245",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '194.187.176.245']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -159822,18 +159872,18 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--e08ba03b-7249-52cc-b4d3-be1aca0d963f",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
+   "id": "indicator--e335f1a1-f89d-5987-ab5d-829dd5d4b659",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
    "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 195.18.18.81",
+   "name": "Honeypot attacker 195.18.18.190",
    "indicator_types": [
     "malicious-activity"
    ],
-   "pattern": "[ipv4-addr:value = '195.18.18.81']",
+   "pattern": "[ipv4-addr:value = '195.18.18.190']",
    "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
@@ -168058,6 +168108,29 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--144ea9a6-ce9d-535d-9cbb-e66941d3a472",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 202.46.28.140",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '202.46.28.140']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "honeypot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--4175d80f-65ea-51f9-ab46-f7b2e30e51f1",
    "created": "2026-11-29T00:00:00.000Z",
    "modified": "2026-11-30T00:00:00.000Z",
@@ -173651,6 +173724,29 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--dcd0c298-6064-5cd3-9a80-8b971b8ef408",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
+   "name": "Honeypot attacker 211.62.121.215",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '211.62.121.215']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00.000Z",
+   "valid_until": "2026-12-07T00:00:00.000Z",
+   "labels": [
+    "honeypot"
+   ],
+   "confidence": 70,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--10d3c3e1-393d-5ac9-bd7c-0dd1e2ca228e",
    "created": "2026-11-22T00:00:00.000Z",
    "modified": "2026-11-30T00:00:00.000Z",
@@ -174430,29 +174526,6 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-28T00:00:00.000Z",
    "valid_until": "2026-12-06T00:00:00.000Z",
-   "labels": [
-    "honeypot"
-   ],
-   "confidence": 70,
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--e3923936-faed-5d03-876c-970a34471e99",
-   "created": "2026-11-22T00:00:00.000Z",
-   "modified": "2026-11-23T00:00:00.000Z",
-   "created_by_ref": "identity--6f1c2f0e-5b1a-5c3e-9d8e-6b6f74697661",
-   "name": "Honeypot attacker 212.47.149.226",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '212.47.149.226']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-22T00:00:00.000Z",
-   "valid_until": "2026-11-30T00:00:00.000Z",
    "labels": [
     "honeypot"
    ],
